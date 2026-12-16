@@ -1,0 +1,166 @@
+html:root {
+  --main-color: #c02135 !important;
+  --text-color: #ffffff !important;
+}
+
+html body button {
+  border-color: #991b1b;
+}
+
+html body button:hover {
+  background-color: #991b1b;
+}
+
+/* Navbar & HUST logo */
+html body .j61 {
+  background-color: var(--main-color);
+  box-shadow: 0 2px 8px rgba(136, 19, 55, 0.25);
+}
+
+html body .j61 .wb6 {
+  height: auto;
+  min-height: 70px;
+  padding: 8px 0;
+  gap: 12px;
+}
+
+html body .j61 .wb6 .k04 .k2b .l01 {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-right: 16px;
+}
+
+.hust-logo-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 42px;
+  padding: 4px 10px;
+  border-radius: 6px;
+  background-color: #ffffff;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.16);
+  flex-shrink: 0;
+}
+
+.hust-logo-img {
+  height: 32px;
+  width: auto;
+  display: block;
+  object-fit: contain;
+}
+
+@media (max-width: 560px) {
+  .hust-logo-badge {
+    height: 34px;
+    padding: 3px 7px;
+  }
+
+  .hust-logo-img {
+    height: 24px;
+  }
+}
+
+/* Upload / loaded status banner */
+html body #z9a #c50 .c28 #i07 .me2 {
+  background-color: var(--main-color);
+  color: var(--text-color);
+  border-color: #881337;
+}
+
+html body #z9a #c50 .c28 #i07 .me2.bc9 {
+  background-color: #d97706;
+  border-color: #b45309;
+  color: #ffffff;
+}
+
+/* Checked CTĐT & day-off pills */
+html body #z9a #c50 .c28 #o84 .ad4 .a202:has(input:checked) {
+  background-color: #fecdd3;
+  border: 2px solid var(--main-color);
+  color: #881337;
+}
+
+html body #z9a #c50 .c46 .p9:has(input:checked) {
+  background-color: #fecdd3;
+  border: 1px solid var(--main-color);
+  color: #881337;
+}
+
+/* Subject autocomplete dropdown */
+html body .e8 .o6f .l1c {
+  background-color: #ffffff;
+  color: #1f2937;
+}
+
+html body .e8 .o6f .l1c li:hover {
+  background-color: #fecdd3 !important;
+  color: #881337;
+}
+
+html body .e8 .o6f .l1c li.y44 {
+  background-color: #fff1f2;
+  color: var(--main-color);
+  font-weight: 600;
+}
+
+/* Subject card context menu hover */
+html body #z9a #c50 .c28 .z03 .y8 .v14 .a64 li:hover {
+  background-color: #fecdd3;
+  color: #881337;
+}
+
+/* Timetable result grid */
+html body .j03.s18 .hd1 .i72 {
+  background-color: #881337;
+  color: #ffffff;
+}
+
+html body .j03.s18 .hd1 .j31 .r97:not(.hf5) .k54 {
+  background-color: var(--main-color);
+  border-color: #881337;
+  color: #ffffff;
+}
+
+html body .j03.s18 .hd1 .j31 .r97:not(.hf5) .k54 .t9e,
+html body .j03.s18 .hd1 .j31 .r97:not(.hf5) .k54 .h15 {
+  color: #fef08a;
+}
+
+html body .j03.s18 .hd1 .j31 .r97.hf5 .k54 {
+  background-color: #475569;
+  border-color: #334155;
+  color: #f8fafc;
+}
+
+/* Custom feature harmony with HUST red */
+.bulk-add-link-btn:hover {
+  background: #fff1f2;
+  color: #9f1239;
+}
+
+.bulk-add-btn-primary,
+.export-classes-btn-primary,
+.drag-picker-choose-btn:not(.is-conflict) {
+  background: var(--main-color);
+  border-color: #991b1b;
+}
+
+.bulk-add-btn-primary:hover:not(:disabled),
+.export-classes-btn-primary:hover,
+.drag-picker-choose-btn:not(.is-conflict):hover {
+  background: #991b1b;
+}
+
+.export-classes-pill:has(input:checked) {
+  border-color: var(--main-color);
+  background: #ffe4e6;
+  color: #881337;
+}
+
+.drag-reschedule-bar {
+  background: #fff1f2;
+  border-color: #fecdd3;
+  color: #881337;
+}
